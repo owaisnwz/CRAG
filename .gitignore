@@ -1,0 +1,49 @@
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+myvenv/
+venv/
+.venv/
+env/
+
+# ── Auto-generated at runtime (do not push) ───────────────────────────────────
+indexes/*
+!indexes/.gitkeep
+cache/*
+!cache/.gitkeep
+
+# ── Documents (large PDF files) ───────────────────────────────────────────────
+Documents/
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter Notebook checkpoints ─────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Build / dist ─────────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
